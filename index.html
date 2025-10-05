@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cafe_aurora.css">
+    <title>Café Aurora</title>
+</head>
+<body>
+    
+<!--Menú-->
+    <section class="menu">
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#bienvenida">Bienvenida</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#precios">Precios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    </section>
+
+<!--Encabezado h1-->
+    <section id="inicio">
+        <h1>CAFÉ AURORA</h1>
+    </section>
+
+        <!--Sección de Bienvenida-->
+        <section id="bienvenida">
+        <h2>Bienvenido a Café Aurora</h2>
+            <p>
+            Un lugar donde el aroma y el sabor se combinan 
+            <br>brindarte momentos únicos.
+            <br>Disfruta de nuestros cafés y 
+            <br>postres en un ambiente cálido y acogedor
+        </p>
+        </section>
+
+            <!--Lista de productos-->
+            <section id="productos">
+            <h2>Nuestros Productos</h2>
+            <ul>
+                <li>Café Americano</li>
+                <li>Capuchino</li>
+                <li>Latte</li>
+                <li>Té Chai</li>
+                <li>Chocolate Caliente</li>
+            </ul>
+            </section>
+
+                <!--Precios-->
+                <section id="precios">
+                    <h2>Nuestros precios</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <td>Producto</td>
+                            <td>Precio</td>
+                        </tr>
+                        <tr>
+                            <td>Café Americano</td>
+                            <td>$35</td>
+                        </tr>
+                        <tr>
+                            <td>Capuchino</td>
+                            <td>$45</td>
+                        </tr>
+                        <tr>
+                            <td>Latte</td>
+                            <td>$50</td>
+                        </tr>
+                        <tr>
+                            <td>Té Chai</td>
+                            <td>$40</td>
+                        </tr>
+                        <tr>
+                            <td>Chocolate Caliente</td>
+                            <td>$55</td>
+                        </tr>
+                    </thead>
+                </table>
+                </section>
+
+                    <!--Contacto-->
+                    <section id="contacto">
+                        <h2>Contacto</h2>
+                        <p>Escríbenos y nos pondremos en contacto contigo:</p>
+                        <form action="submit" method="post">
+                            <label for="nombre">Nombre:</label><br>
+                            <input type="text" id="nombre" name="nombre"><br><br>
+
+                                <label for="email">Correo electrónico:</label><br>
+                                <input type="email" id="email" name="email"><br><br>
+
+                                    <label for="mensaje">Mensaje:</label><br>
+                                    <textarea id="mensaje" name="mensaje" rows="5" cols="33"></textarea><br><br>
+
+                                        <button type="submit">Enviar</button>
+                        </form>
+                    </section>
+</body>
+</html>

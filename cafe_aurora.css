@@ -1,0 +1,295 @@
+/*CUERPO DEL HTML*/
+html{
+    scroll-behavior: smooth; /* opcional: scroll suave */
+}
+
+body{
+    padding: 30px;
+    background-color: #110d08;
+}
+
+/*MENÚ*/
+nav ul li {
+    display: inline-block;
+    margin-right: 30px;
+}
+
+    nav ul li:last-child {
+        margin-right: 0;
+    }
+
+        nav ul li a {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            display: block;
+            text-decoration: none;
+            position: relative;
+            color: #e7d2b8;
+        }
+
+            nav ul li a::after {
+                content: "";
+                display: block;
+                position: absolute;
+                left: 0;
+                bottom: 10;
+                width: 0%;
+                background-color: #9c823b;
+                height: 2px;
+                transition: 300ms all;
+            }
+
+                nav ul li a:hover::after {
+                    width: 100%;
+                }
+
+                    /*RESPONSIVE PARA EL MENÚ*/
+                    @media (max-width: 768px) {
+                    nav ul {
+                        flex-direction: column;
+                        align-items: center;
+                    }
+
+                        nav ul a {
+                            display: block;
+                            margin-bottom: 10px;
+                        }
+                        }
+
+/*TÍTULO*/
+h1{
+    font-family: "Playfair Display", serif;
+    font-size: 50px;
+    color: #fff5e8;
+    text-align: center;
+}
+
+    h2{
+        font-family: "Playfair Display, serif";
+        font-size: 40px;
+        text-align: center;
+        color: #fff5e8;
+    }
+
+        p, li, td, label, input, button{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: #fff5e8;
+        }
+
+/*FONDOS POR SECCIÓN*/
+        /*INICIO*/
+        #inicio{
+        position: relative;
+        padding: 20px 20px; /* arriba/abajo y lateral */
+        min-height: 50vh; /* opcional, que ocupe toda la pantalla */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white; /* para que el texto contraste */
+        overflow: hidden;
+        }
+
+            #inicio::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('img/inicio.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: blur(5px);
+            z-index: -1; /* manda el fondo detrás del contenido */
+            }
+            
+                /*BIENVENIDA*/
+                #bienvenida{
+                position: relative;
+                padding: 20px 20px; /* arriba/abajo y lateral */
+                min-height: 50vh; /* opcional, que ocupe toda la pantalla */
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                color: white; /* para que el texto contraste */
+                overflow: hidden;
+                }
+
+                    #bienvenida::before {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background-image: url('img/productos.jpg');
+                    background-size: cover;
+                    background-position: center;
+                    filter: blur(5px);
+                    z-index: -1; /* manda el fondo detrás del contenido */
+                    }
+
+                        /*NUESTROS PRODUCTOS*/
+                        #productos{
+                        position: relative;
+                        padding: 20px 20px; /* arriba/abajo y lateral */
+                        min-height: 50vh; /* opcional, que ocupe toda la pantalla */
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        text-align: center;
+                        color: rgb(255, 255, 255); /* para que el texto contraste */
+                        overflow: hidden;
+                        }
+
+                            #productos::before {
+                            content: "";
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                            width: 100%;
+                            height: 100%;
+                            background-image: url('img/bienvenida.jpg');
+                            background-size: cover;
+                            background-position: center;
+                            filter: blur(5px);
+                            z-index: -1; /* manda el fondo detrás del contenido */
+                            }
+
+                                /*PRECIOS*/
+                                #precios{
+                                position: relative;
+                                padding: 20px 20px; /* arriba/abajo y lateral */
+                                min-height: 50vh; /* opcional, que ocupe toda la pantalla */
+                                display: flex;
+                                justify-content: center;
+                                align-items: center;
+                                text-align: left;
+                                color: rgb(255, 255, 255); /* para que el texto contraste */
+                                overflow: hidden;
+                                }
+
+                                    #precios::before {
+                                    content: "";
+                                    position: absolute;
+                                    top: 0;
+                                    left: 0;
+                                    width: 100%;
+                                    height: 100%;
+                                    background-image: url('img/precios.jpg');
+                                    background-size: cover;
+                                    background-position: center;
+                                    filter: blur(5px);
+                                    z-index: -1; /* manda el fondo detrás del contenido */
+                                    }
+
+                                        /*CONTACTO*/
+                                        #contacto{
+                                        position: relative;
+                                        padding: 20px; /* arriba/abajo y lateral */
+                                        min-height: 50vh; /* opcional, que ocupe toda la pantalla */
+                                        display: flex;
+                                        justify-content: center;
+                                        align-items: center;
+                                        text-align: center;
+                                        color: rgb(255, 255, 255); /* para que el texto contraste */
+                                        overflow: hidden;
+                                        }
+
+                                            #contacto::before {
+                                            content: "";
+                                            position: absolute;
+                                            top: 0;
+                                            left: 0;
+                                            width: 100%;
+                                            height: 100%;
+                                            background-image: url('img/contacto.jpg');
+                                            background-size: cover;
+                                            background-position: center;
+                                            filter: blur(5px);
+                                            z-index: -1; /* manda el fondo detrás del contenido */
+                                            }
+
+/*POSICIÓN DEL TEXTO A LA DERECHA */
+#bienvenida, #precios{
+position: relative;
+padding: 40px 20px;
+min-height: auto; /* que se adapte al contenido */
+display: block; /* importante */
+text-align: left; /* para que listas, párrafos y tablas se alineen normal */
+color: white;
+overflow: hidden;
+}
+    /*POSICIÓN DEL TEXTO A LA DERECHA */
+    #productos, #contacto{
+    position: relative;
+    padding: 40px 20px;
+    min-height: auto; /* que se adapte al contenido */
+    display: block; /* importante */
+    text-align: right; /* para que listas, párrafos y tablas se alineen normal */
+    color: white;
+    overflow: hidden;
+    }
+
+
+/*BUTTON*/
+button {
+  background-color: #9c823b; /* color café */
+  color: white;
+  border: 2px solid #9c823b;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+    button:hover {
+    background-color: transparent; /* fondo transparente al pasar el mouse */
+    color: #9c823b; /* cambia el color del texto */
+    border-color: #fffcf9; /* borde al pasar el mouse */
+    }
+
+/*FORMULARIO*/
+form {
+  background-color: rgba(0,0,0,0.3); /* negro semitransparente */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/*INPUT, TEXTAREA*/
+    /* Campos de texto y área de mensaje */
+    input, textarea {
+    background-color: rgba(255, 255, 255, 0.2); /* fondo semi-transparente */
+    border: 2px solid #9c823b; /* borde color café */
+    color: white; /* color del texto */
+    padding: 10px; /* espacio dentro de la caja */
+    border-radius: 5px; /* esquinas redondeadas */
+    width: 100%; /* ocupa todo el ancho del contenedor */
+    font-size: 18px;
+    }
+
+        /* Efecto al enfocar el campo */
+        input:focus, textarea:focus {
+        outline: none; /* quita el borde azul por defecto */
+        border-color: #fffcf9; /* cambia el color del borde al enfocar */
+        background-color: rgba(255, 255, 255, 0.3); /* fondo un poco más visible */
+        }
+
+/*EFECTOS DE TABLA*/
+table {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+    form {
+        box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+
+/*CENTRAR MENÚ*/
+.menu{
+    text-align: center;
+}
